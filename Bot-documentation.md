@@ -2,6 +2,7 @@
 
 The bot requires an API key with at least READ INFO and TRADE LIMIT permission.
 So far I am still doing tests and the bot do not send real orders but it shows you what it would have done.
+For the testing, the bot used fake unique UUID for the database inserts.
 
 ````
 ./bittrex -a ~/apikey -b
