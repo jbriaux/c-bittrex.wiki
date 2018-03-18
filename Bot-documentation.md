@@ -47,6 +47,10 @@ Buy orders are shown like this
 BUY BTC-XEM at 0.00003246, quantity: 60.49839803 (BTC: 0.00196378), fees: 0.00000491
 BUY BTC-ADA at 0.00001853, quantity: 105.97830545 (BTC: 0.00196378), fees: 0.00000491
 ````
+Sell orders are shown like this
+````
+SELL BTC-ETH at 0.06600558, quantity: 0.02996728, Gain: 0.00000928
+````
 
 Do not use the bot, I have to add at least:
 - resuming if bot did shutdown with something to sell (order not market as processed in DB).
