@@ -1,8 +1,7 @@
 # Starting in bot mode
 
 The bot requires an API key with at least READ INFO and TRADE LIMIT permission.
-So far I am still doing tests and the bot do not send real orders but it shows you what it would have done.
-For the testing, the bot used fake unique UUID for the database inserts.
+I am currently testing the bot, use at your own risk.
 
 ````
 ./bittrex -a ~/apikey -b
@@ -11,7 +10,7 @@ For the testing, the bot used fake unique UUID for the database inserts.
 The bot will first check the database connection and if it can't connect to DB, it will exit.
 Depending on your value of MAX_ACTIVE_MARKETS (5 by default), the bot will trade on the top 5 markets (in Volume on the last 24h).
 
-The bot starts one thread / market and will throw every minutes on the console some indicators (RSI: Wilder/Bechu and MACD). When the thread starts, the bot gathers 28 minutes of history to init arrays used for RSI and MACD. The bot will query your BTC available and will divide your available BTC by the number of active markets (5 by default).
+The bot starts one thread / market and will throw every minutes on the console some indicators (RSI: Wilder/Bechu and MACD). When the thread starts, the bot gathers 28 minutes of history to init arrays used for RSI and MACD. The bot will query your BTC available and will divide your available BTC by the number of active markets (5 by default). It will trade with 99% of available BTC (to have some extra BTC available for the fees when buying).
 
 So for example if you have 1 BTC in your BTC wallet, the bot will use 0.2BTC / thread.
 
@@ -51,7 +50,3 @@ Sell orders are shown like this
 ````
 SELL BTC-ETH at 0.06600558, quantity: 0.02996728, Gain: 0.00000928
 ````
-
-Do not use the bot, I have to add at least:
-- resuming if bot did shutdown with something to sell (order not market as processed in DB).
-- make sure the init is ok (API replied correctly for the init part of indicators)
