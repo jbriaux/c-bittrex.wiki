@@ -14,7 +14,7 @@ The bot starts one thread / market and will throw every minutes on the console (
 
 So for example if you have 1 BTC in your BTC wallet, the bot will use 0.2BTC / thread.
 
-If some API calls failed, they will also be shown on the console. The bot will also show BUY and SELL orders and will warn you if it did buy something but no opportunity to sell was found and show the loss(buy when RSI 14, in minutes, is lower than 30 and sell when RSI is greater than 70 or sell if the gain is > 1% whatever the RSI is). When the bot sells it also show the gain (which includes the fees of bittrex at buy and sell, both are 0.25%).
+If some API calls failed, they will also be shown on the console. The bot will also show BUY and SELL orders and will warn you if it did buy something but no opportunity to sell was found and show the loss(buy when RSI 14, in minutes, is lower than 30 and if the RSI in hour is lower than 60 and sell when RSI(14, mn) is greater than 70 or sell if the gain is > 1% whatever the RSI is). When the bot sells it also show the gain (which includes the fees of bittrex at buy and sell, both are 0.25%).
 
 When the sell order is complete, the bot check the rank of the market(coin) on bittrex to see if its rank (in volume) has decreased. In this case, the thread ends. Otherwise it will wait for another opportunity to buy.
 The bot does not check (yet) for RSI divergence so it might buy when it should not.
