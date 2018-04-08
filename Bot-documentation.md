@@ -55,4 +55,4 @@ SELL BTC-ETH at 0.06600558, quantity: 0.02996728, Gain: 0.00000928
 ````
 
 To exit the bot, type STOP in the CLI (and press Enter), after max one minute, the threads will exit.
-If one thread did buy a coin when stop is called, the thread will place a sell order (+1% of buy) before exiting.
+If one thread did buy a coin when stop is called, the thread will place a sell order (+1% of buy value) before exiting.
